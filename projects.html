@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en" class="js-off">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI projects · Adam Fulop</title>
+<meta name="description" content="A PM workflow with an AI assistant, a phone scan turned into five house concepts, an open-source design tool, a property research pipeline and more, each with its result.">
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<link rel="canonical" href="https://adamfulop.com/projects.html">
+<meta property="og:title" content="AI projects · Adam Fulop">
+<meta property="og:description" content="A PM workflow with an AI assistant, a phone scan turned into five house concepts, an open-source design tool, a property research pipeline and more, each with its result.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://adamfulop.com/projects.html">
+<meta property="og:image" content="https://adamfulop.com/assets/img/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"CollectionPage","name":"AI projects · Adam Fulop","url":"https://adamfulop.com/projects.html","description":"A PM workflow with an AI assistant, a phone scan turned into five house concepts, an open-source design tool, a property research pipeline and more, each with its result.","author":{"@type":"Person","@id":"https://adamfulop.com/#adam","name":"Adam Fulop","url":"https://adamfulop.com/"}}]}</script>
+<link rel="preload" href="assets/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/site.css">
+<link rel="stylesheet" href="assets/portfolio.css">
+<link rel="stylesheet" href="assets/review.css">
+<script src="assets/site.js" defer></script><script src="assets/models/viewer.js" defer></script><script src="assets/portfolio.js" defer></script></head>
+<body><a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap">
+<a class="mark" href="index.html"><svg viewBox="0 0 32 34" width="32" height="34" aria-hidden="true"><path fill="currentColor" d="M1 9 16 1l15 8-15 8zM1 13l15 8 15-8v6l-15 8-15-8zM1 23l15 8 15-8v3l-15 8-15-8z"/></svg>Adam Fulop</a>
+<nav aria-label="Main"><a href="index.html">Home</a><a href="projects.html" aria-current="page">AI projects</a><a href="writing.html">Writing</a><a href="career.html">Career</a><a href="contact.html">Contact</a></nav></div></header>
+<main id="main">
+<div class="wrap cols top2"><h1>AI projects</h1><p class="intro-p">I run my job at Diligent on the first one. The rest are personal. In August I asked AI to help me model a tap fitting. By December I was walking around a 3D model of a whole house. The odd one out is eBlokk, from before AI.</p>
+<ul class="index2"><li><a href="#workflow">PM workflow</a><span>The setup I run my job on</span></li><li><a href="#one-walk">One Walk</a><span>A phone scan, turned into five house concepts</span></li><li><a href="#tap">Chat-to-3D Workbench</a><span>An open-source design tool</span></li><li><a href="#beagle">Property Beagle</a><span>Due diligence on property listings</span></li><li><a href="#orchard">Orchard House</a><span>A farmhouse, prototyped in 3D</span></li><li><a href="#bird">Bird Listener</a><span>Microphones that name the birds</span></li><li><a href="#eblokk">eBlokk</a><span>Digital receipts, before AI</span></li></ul></div>
+<section class="story " id="workflow"><div class="wrap cols pad"><div class="copy"><p class="byline">2026 · At work</p><h2>I run my day job on a PM workflow I built</h2></div>
+<div class="copy words"><p>It’s a knowledge base on my laptop with an AI assistant on top. Every initiative, meeting and decision is in there, so I can ask why we chose something and get the meeting where we did.</p>
+<p>Five of the nine scheduled jobs are plain scripts, which cost nothing to run and can’t make things up.</p>
+<a class="read" href="work/pm-workspace.html">Inside my PM workflow →</a></div>
+</div></section>
+<section class="story flagship" id="one-walk"><div class="wrap cols pad"><div class="copy"><p class="byline">December 2026 · For a family I know</p><h2>One Walk: a phone scan, turned into five house concepts</h2>
+<p>They wanted to remodel their home. I scanned it with my phone, 20 rooms in 26 minutes, and used AI to see how far one scan could go.</p>
+<p class="status"><strong>Result:</strong> five concepts they can walk through, with plans, a study and a budget. No architect has reviewed them yet.</p>
+<a class="read" href="work/one-walk.html">From the scan to the walk →</a></div>
+<figure class="model3d house3d" data-model="house" data-file="renovated-home">
+<div class="view"><img src="assets/img/one-walk-model.jpg" alt="3D model of the renovated home: white walls, a red roof and a small brick base, on an invented lawn"><canvas aria-label="Interactive 3D model of the renovated home. Drag to look around. Choose Walk inside to go through the rooms with W A S D and the arrow keys, or pick a room from the list."></canvas><p class="room" aria-live="polite"></p><button class="start" type="button">Explore in 3D <span>Look around or walk inside, 4 MB</span></button><p class="wait">Loading the house…</p><p class="fail">The 3D model needs a browser with WebGL.</p></div>
+<div class="controls"><div class="steps" role="group" aria-label="View"><button type="button" data-view="outside" aria-pressed="true">Outside</button><button type="button" data-view="up" aria-pressed="false">Roof off</button><button type="button" data-view="ground" aria-pressed="false">Ground floor</button><button type="button" data-do="walk" aria-pressed="false">Walk inside</button></div><select aria-label="Go to a room"><option value="">Go to a room…</option></select></div>
+<figcaption><span class="hint">Drag to look around, take the roof off or walk inside.</span> <span>The lawn, the trees and the sunlight are made up.</span></figcaption></figure></div></section>
+<section class="story " id="tap"><div class="wrap cols pad" id="workbench"><div class="copy"><p class="byline">August to November 2026 · Open source</p><h2><span class="nw">Chat-to-3D</span> Workbench: 11 releases in 10 days</h2>
+<p>It started with a screw-on part for my garden tap. In Workbench you pin a comment to the exact part you want changed, check the revision and get new files.</p>
+<p class="status"><strong>Result:</strong> a printed part, a CAD workflow, and 10 projects designed with it, including the timber frame on the home page.</p>
+<a class="read" href="work/workbench.html">From a printed part to Workbench →</a></div>
+<figure class="demo"><div class="frame"><video class="loop" muted playsinline loop preload="none" poster="assets/img/wb-aerator-studio-turn.jpg" aria-label="Rotating design render of the threaded tap aerator"><source src="assets/video/wb-aerator-studio-turn.mp4" type="video/mp4"></video><button class="toggle" type="button" aria-label="Pause the animation"><svg class="i-pause" viewBox="0 0 24 24" fill="currentColor"><rect x="6" y="5" width="4" height="14" rx="1"/><rect x="14" y="5" width="4" height="14" rx="1"/></svg><svg class="i-play" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></button></div><figcaption>Studio render. Next I’ll compare the four samples on the same tap.</figcaption></figure></div></section>
+<section class="story beagle" id="beagle"><div class="wrap cols pad"><div class="copy"><p class="byline">November 2025 to June 2026 · Personal tool</p><h2>Property Beagle: tedious due diligence, turned into an AI pipeline</h2></div>
+<div class="copy words"><p>I used to check rural property listings by hand. This pipeline does it for me, and a Chrome extension shows the answers next to the listing. It was my first big AI build.</p>
+<p class="status"><strong>Product call:</strong> agents and sellers fund the listing sites, so I kept it as a niche tool for myself.</p>
+<a class="read" href="work/property-beagle.html">How the pipeline works →</a></div>
+</div></section>
+<section class="story " id="orchard"><div class="wrap cols pad"><div class="copy"><p class="byline">December 2026 · Design study</p><h2>Orchard House</h2>
+<p>I prototyped a farmhouse before I wrote a brief: one day of work and about ten iterations. Then I worked backwards and checked the plot, the sun, the slope and the building rules.</p>
+<p class="status"><strong>Result:</strong> a 53-page design study, and a workflow I can use on the next one.</p>
+<a class="read" href="work/orchard-house.html">How I worked backwards from the model →</a></div>
+<figure class="model3d house3d" data-model="orchard">
+<div class="view"><img src="assets/img/orchard-model.jpg" alt="Orchard House, a long farmhouse with a courtyard, pond and fire circle, seen from the garden"><canvas aria-label="Interactive 3D model of Orchard House. Drag to look around, or use the arrow keys."></canvas><button class="start" type="button">Walk around the house <span>3D model, 3 MB</span></button><p class="wait">Loading the house…</p><p class="fail">The 3D model needs a browser with WebGL.</p></div>
+<div class="controls"><div class="steps" role="group" aria-label="Viewpoint"><button type="button" data-view="garden" aria-pressed="true">Garden</button><button type="button" data-view="court" aria-pressed="false">Courtyard</button><button type="button" data-view="inside" aria-pressed="false">Inside</button><button type="button" data-view="beds" aria-pressed="false">Beds</button><button type="button" data-view="above" aria-pressed="false">Above</button></div>
+<div class="steps" role="group" aria-label="Layers"><button type="button" data-do="roof" aria-pressed="false">Roof off</button><button type="button" data-do="pipes" aria-pressed="false">Pipes</button></div>
+<div class="sun"><div class="steps" role="group" aria-label="Time of year"><button type="button" data-month="4-20" aria-pressed="true">June</button><button type="button" data-month="8-16" aria-pressed="false">December</button></div><label>Sun <input type="range" data-do="hour" min="4" max="20" step=".5" value="15" aria-label="Time of day"></label><output>15:00</output></div></div>
+<figcaption>The real model, drawn live in Three.js. Drag to look around, take the roof off or move the sun. The site around it is left out.</figcaption></figure></div></section>
+<section class="story " id="bird"><div class="wrap cols pad"><div class="copy"><p class="byline">November 2026 · Hardware design</p><h2>Bird Listener</h2>
+<p>Garden microphones that name the birds they hear. I designed the circuit board and the weatherproof case. The solar version cost too much, so I redesigned it around a power cable.</p>
+<p class="status"><strong>Where it stands:</strong> designed, with nothing manufactured yet.</p></div>
+<figure class="model3d" data-model="bird"><div class="view"><img src="assets/img/bird-model.jpg" alt="The Bird Listener circuit board in its case, with the lid off"><canvas aria-label="Interactive 3D model of the Bird Listener. Drag to rotate it, or use the arrow keys."></canvas><p class="wait">Loading the model…</p></div>
+<div class="tools" role="group" aria-label="Bird Listener view"><button type="button" data-do="turn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9a10 5 0 1 0 6-1M8 4l4 4-4 4"/></svg>Rotate</button><button type="button" data-do="open" aria-pressed="true">Close the case</button></div>
+<figcaption>The real board from KiCad, in the case I designed for it. The power cable is left out, and a few parts are simplified.</figcaption></figure></div></section>
+<section class="story receipt-story ruledin" id="eblokk"><div class="wrap cols pad"><div class="copy"><p class="byline">2018 · Before AI · Team of three</p><h2>eBlokk</h2>
+<p>An app for digital receipts, from a design course. We set out to save paper. Nobody we interviewed cared much about that. They wanted to find the receipt months later, when the washing machine broke.</p>
+<p class="status"><strong>Result:</strong> a tested prototype with a different goal from the one we started with.</p>
+<a class="read" href="work/eblokk.html">How the interviews changed it →</a></div>
+<figure class="gallery receipts" data-gallery>
+<img src="assets/img/receipt-011.png" alt="Intro and home screens from the eBlokk prototype">
+<div class="steps" role="group" aria-label="Original eBlokk prototype screens"><button type="button" aria-pressed="true" data-src="assets/img/receipt-011.png" data-alt="Intro and home screens from the eBlokk prototype" data-caption="The prototype grouped purchases so people could find a receipt later.">Home</button>
+<button type="button" aria-pressed="false" data-src="assets/img/receipt-013.png" data-alt="eBlokk camera screen beside a digitised receipt" data-caption="Existing paper receipts could be scanned into the same collection.">Scan</button>
+<button type="button" aria-pressed="false" data-src="assets/img/receipt-014.png" data-alt="Warranty screens for a purchase with a QR code" data-caption="A purchase, its supporting documents and proof to show at the shop.">Warranty</button>
+<button type="button" aria-pressed="false" data-src="assets/img/receipt-015.png" data-alt="A list of offers next to a coupon" data-caption="People wanted to keep discounts separate from their receipts.">Coupons</button>
+</div>
+<figcaption aria-live="polite">The prototype grouped purchases so people could find a receipt later.</figcaption></figure></div></section>
+</main>
+<footer id="contact"><div class="wrap"><div><b>Get in touch</b><a href="https://www.linkedin.com/in/fulopadam/">Message Adam on LinkedIn ↗</a></div>
+ <div><b>Writing</b><a href="https://adamfulop.substack.com">Substack ↗</a> · <a href="https://medium.com/@adamfulop.com/how-we-designed-an-e-receipt-app-for-cashless-payments-case-study-dc4a10b6db86">Medium ↗</a></div>
+ <div><b>Code</b><a href="https://github.com/aadaam1">GitHub ↗</a></div>
+ <a href="index.html">Back to Home ↑</a></div></footer></body></html>

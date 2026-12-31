@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en" class="js-off">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Orchard House, a farmhouse designed with AI in 3D · Adam Fulop</title>
+<meta name="description" content="About ten versions of a farmhouse in a day with AI and Three.js, then working backwards to find out what it would take to build it.">
+<link rel="icon" href="../assets/icon.svg" type="image/svg+xml">
+<link rel="canonical" href="https://adamfulop.com/work/orchard-house.html">
+<meta property="og:title" content="Orchard House, a farmhouse designed with AI in 3D · Adam Fulop">
+<meta property="og:description" content="About ten versions of a farmhouse in a day with AI and Three.js, then working backwards to find out what it would take to build it.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://adamfulop.com/work/orchard-house.html">
+<meta property="og:image" content="https://adamfulop.com/assets/img/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","headline":"I prototyped the house before I wrote the brief","description":"About ten versions of a farmhouse in a day with AI and Three.js, then working backwards to find out what it would take to build it.","url":"https://adamfulop.com/work/orchard-house.html","image":"https://adamfulop.com/assets/img/share.jpg","author":{"@type":"Person","@id":"https://adamfulop.com/#adam","name":"Adam Fulop","url":"https://adamfulop.com/"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://adamfulop.com/"},{"@type":"ListItem","position":2,"name":"AI projects","item":"https://adamfulop.com/projects.html"},{"@type":"ListItem","position":3,"name":"I prototyped the house before I wrote the brief","item":"https://adamfulop.com/work/orchard-house.html"}]}]}</script>
+<link rel="stylesheet" href="../assets/site.css">
+<link rel="stylesheet" href="../assets/portfolio.css">
+<link rel="stylesheet" href="../assets/review.css"><script src="../assets/portfolio.js" defer></script></head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap">
+<a class="mark" href="../index.html"><svg viewBox="0 0 32 34" width="32" height="34" aria-hidden="true"><path fill="currentColor" d="M1 9 16 1l15 8-15 8zM1 13l15 8 15-8v6l-15 8-15-8zM1 23l15 8 15-8v3l-15 8-15-8z"/></svg>Adam Fulop</a>
+<nav aria-label="Main"><a href="../index.html">Home</a><a href="../projects.html" aria-current="page">AI projects</a><a href="../writing.html">Writing</a><a href="../career.html">Career</a><a href="../contact.html">Contact</a></nav></div></header>
+<main id="main">
+<div class="wrap cols top2 case2"><div class="crumbs note"><a href="../projects.html">AI projects</a><span>/</span><span>Orchard House · Design study</span></div>
+<h1>I prototyped the house before I wrote the brief</h1><p class="intro-p">About ten versions in a day, walking around each one in 3D. Once I had a house I liked, I worked backwards to find out what it would take to build it.</p>
+<dl class="overview"><dt>My role</dt><dd>Solo design study</dd><dt>When</dt><dd>18 to 21 December 2026</dd><dt>Built with</dt><dd>Claude Code, Codex and Three.js</dd><dt>Result</dt><dd>A 53-page design study, and a workflow I can use on the next house. Not yet reviewed by an architect.</dd></dl></div>
+<article class="prose parts">
+<section class="part" id="model"><h2>I designed it by asking for changes</h2><div class="text"><p>I wanted a long farmhouse in the countryside, with a courtyard and a vegetable garden. I’d ask for a change, look at it from a few angles and point to the next thing that bothered me. I could hide the roof, slice through the building and move the sun.</p></div><figure class="wide model3d house3d" data-model="orchard">
+<div class="view"><img src="../assets/img/orchard-model.jpg" alt="Orchard House, a long farmhouse with a courtyard, pond and fire circle, seen from the garden"><canvas aria-label="Interactive 3D model of Orchard House. Drag to look around, or use the arrow keys."></canvas><button class="start" type="button">Walk around the house <span>3D model, 3 MB</span></button><p class="wait">Loading the house…</p><p class="fail">The 3D model needs a browser with WebGL.</p></div>
+<div class="controls"><div class="steps" role="group" aria-label="Viewpoint"><button type="button" data-view="garden" aria-pressed="true">Garden</button><button type="button" data-view="court" aria-pressed="false">Courtyard</button><button type="button" data-view="inside" aria-pressed="false">Inside</button><button type="button" data-view="beds" aria-pressed="false">Beds</button><button type="button" data-view="above" aria-pressed="false">Above</button></div>
+<div class="steps" role="group" aria-label="Layers"><button type="button" data-do="roof" aria-pressed="false">Roof off</button><button type="button" data-do="pipes" aria-pressed="false">Pipes</button></div>
+<div class="sun"><div class="steps" role="group" aria-label="Time of year"><button type="button" data-month="4-20" aria-pressed="true">June</button><button type="button" data-month="8-16" aria-pressed="false">December</button></div><label>Sun <input type="range" data-do="hour" min="4" max="20" step=".5" value="15" aria-label="Time of day"></label><output>15:00</output></div></div>
+<figcaption>The real model, drawn live in Three.js. Drag to look around, take the roof off or move the sun. The site around it is left out.</figcaption></figure></section>
+<section class="part" id="sun"><h2>The vegetable beds were in the wrong place</h2><div class="text"><p>The first layout looked fine from the garden. Then I ran the sun across a December day, and the beds spent all of it in shadow. I lowered the ground by 60 centimetres and moved the beds three metres.</p><figure class="daylight">
+    <h3>Sun on the vegetable beds</h3>
+    <div class="steps" role="group" aria-label="Month for the sun study"><button aria-pressed="true">December</button><button aria-pressed="false">March</button></div>
+    <div aria-live="polite">
+      <div class="meter"><span>Original</span><i style="--daylight:0%"></i><b>0 h</b></div>
+      <div class="meter"><span>Revised</span><i style="--daylight:53.75%"></i><b>4.3 h</b></div>
+    </div>
+    <figcaption>Simulated hours of direct sun on an eight-hour scale. The revised concept combines new ground levels with a three-metre move.</figcaption>
+  </figure></div></section>
+<section class="part" id="study"><h2>Working backwards from the house</h2><div class="text"><p>I checked the model against the terrain, the climate and the building rules, and generated the plans, sections and tables from it. AI drew them. I set every requirement and reviewed every change.</p><p>One section showed ventilation ducts in a ceiling that didn’t exist. The first budget came out about 15% over, so I built a cost plan I could adjust.</p></div><figure class="wide">
+    <img src="../assets/img/orchard-plan.jpg" alt="Floor plan of the long house: patio and kitchen at one end, masonry stove in the middle, bedrooms at the quiet end, 146.1 square metres clear interior" loading="lazy">
+    <figcaption><span>Floor plan from the A3 set, drawn from the model. 146.1 m² clear interior.</span><span class="note">Model output</span></figcaption>
+  </figure></section>
+
+</article>
+<nav class="wrap case-next" aria-label="Return"><a href="../projects.html#orchard"><b>← Back to AI projects</b></a></nav>
+</main>
+<footer id="contact"><div class="wrap"><div><b>Get in touch</b><a href="https://www.linkedin.com/in/fulopadam/">Message Adam on LinkedIn ↗</a></div>
+ <div><b>Writing</b><a href="https://adamfulop.substack.com">Substack ↗</a> · <a href="https://medium.com/@adamfulop.com/how-we-designed-an-e-receipt-app-for-cashless-payments-case-study-dc4a10b6db86">Medium ↗</a></div>
+ <div><b>Code</b><a href="https://github.com/aadaam1">GitHub ↗</a></div>
+ <a href="../index.html">Back to Home ↑</a></div></footer>
+<script src="../assets/site.js" defer></script><script src="../assets/models/viewer.js" defer></script>
+</body></html>

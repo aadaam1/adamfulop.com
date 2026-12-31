@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en" class="js-off">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Property Beagle, an AI pipeline for property listings · Adam Fulop</title>
+<meta name="description" content="The AI pipeline I built to check rural property listings: travel times, planning rules, photo checks and a Chrome extension.">
+<link rel="icon" href="../assets/icon.svg" type="image/svg+xml">
+<link rel="canonical" href="https://adamfulop.com/work/property-beagle.html">
+<meta property="og:title" content="Property Beagle, an AI pipeline for property listings · Adam Fulop">
+<meta property="og:description" content="The AI pipeline I built to check rural property listings: travel times, planning rules, photo checks and a Chrome extension.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://adamfulop.com/work/property-beagle.html">
+<meta property="og:image" content="https://adamfulop.com/assets/img/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","headline":"I checked listings by hand. Then I built a pipeline.","description":"The AI pipeline I built to check rural property listings: travel times, planning rules, photo checks and a Chrome extension.","url":"https://adamfulop.com/work/property-beagle.html","image":"https://adamfulop.com/assets/img/share.jpg","author":{"@type":"Person","@id":"https://adamfulop.com/#adam","name":"Adam Fulop","url":"https://adamfulop.com/"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://adamfulop.com/"},{"@type":"ListItem","position":2,"name":"AI projects","item":"https://adamfulop.com/projects.html"},{"@type":"ListItem","position":3,"name":"I checked listings by hand. Then I built a pipeline.","item":"https://adamfulop.com/work/property-beagle.html"}]}]}</script>
+<link rel="stylesheet" href="../assets/site.css">
+<link rel="stylesheet" href="../assets/portfolio.css">
+<link rel="stylesheet" href="../assets/review.css"></head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap">
+<a class="mark" href="../index.html"><svg viewBox="0 0 32 34" width="32" height="34" aria-hidden="true"><path fill="currentColor" d="M1 9 16 1l15 8-15 8zM1 13l15 8 15-8v6l-15 8-15-8zM1 23l15 8 15-8v3l-15 8-15-8z"/></svg>Adam Fulop</a>
+<nav aria-label="Main"><a href="../index.html">Home</a><a href="../projects.html" aria-current="page">AI projects</a><a href="../writing.html">Writing</a><a href="../career.html">Career</a><a href="../contact.html">Contact</a></nav></div></header>
+<main id="main">
+<div class="wrap cols top2 case2"><div class="crumbs note"><a href="../projects.html">AI projects</a><span>/</span><span>Property Beagle · Personal tool</span></div>
+<h1>I checked listings by hand. Then I built a pipeline.</h1><p class="intro-p">Looking at rural property is a hobby of mine. The listing gives you a price and nice photos. The railway behind the trees you find yourself.</p>
+<dl class="overview"><dt>My role</dt><dd>My own product, built with AI</dd><dt>When</dt><dd>November 2025 to June 2026</dd><dt>Built with</dt><dd>Scrapers, map services, AI models, a reference on 6,255 towns and villages, and a Chrome extension</dd><dt>Result</dt><dd>One pipeline does the checks I used to do by hand. I kept it as a niche tool for myself.</dd></dl></div>
+<article class="prose parts">
+<section class="part"><h2>What one listing goes through</h2><div class="text"><p>I once went through 400 to 500 listings myself: read the text, study the photos, open a satellite map, look at what’s around the house. The pipeline does those steps for me.</p><figure class="pipeline"><ul class="flow"><li><b class="script">Script</b><span><strong>Collect</strong>Price, description and photos. It skips anything I’ve already seen.</span></li><li><b class="script">Script</b><span><strong>Look up</strong>Travel times, the satellite view, the town’s population and services, price trends and the local zoning plan.</span></li><li><b class="ai">AI</b><span><strong>Read the photos</strong>Five reviewers cover the building, the interior, the garden, the surroundings, and whether the photos match the description.</span></li><li><b class="ai">AI</b><span><strong>Cross-check</strong>One more pass compares the findings and scores the place against my preferences.</span></li><li><b class="me">Me</b><span><strong>Decide</strong>I get a shortlist, the reasons behind it and questions for the viewing.</span></li></ul></figure></div></section>
+<section class="part"><h2>The railway I’d missed</h2><div class="text"><p>One house looked good on paper. The pipeline scored it low and mentioned a railway. I hadn’t noticed one. I opened the satellite view, and the tracks ran about 30 metres from the plot. A result looks like this:</p><div class="meeting sample"><div class="paper"><div class="paperhead"><b>House with a garden, 4 rooms</b><span>Invented example</span></div><ul class="found"><li><b>Railway</b><span>Tracks close behind the garden. The listing doesn’t mention them.</span></li><li><b>Roof</b><span>Two photos show different tiles. Ask when it was repaired.</span></li><li><b>Garden</b><span>Private on three sides, open to the road.</span></li><li><b>Photos</b><span>They match the description, apart from a “new kitchen” that isn’t shown.</span></li><li><b>Planning</b><span>The town’s zoning plan is online. Check what you can add.</span></li></ul></div></div></div></section>
+<section class="part"><h2>Getting it to take a side</h2><div class="text"><p>My first versions were too polite. Almost every house came out at 5 or 6 out of 10. I gave the model a 28-point scoring sheet and hard penalties, such as an industrial site next door, and the scores finally spread out.</p><p>A full read costs about 64 cents per property on the best models, and about 8 cents on cheaper ones.</p></div></section>
+<section class="part"><h2>One part I switched off</h2><div class="text"><p>Some agents hide the address, so I tried to find the house from its photos. On five houses I’d located myself, the AI’s median miss was 365 metres. The pin already in the listing missed by 4.</p></div></section>
+<section class="part"><h2>Why it isn’t a business</h2><div class="text"><p>Sellers and agents pay the listing sites I used, so nobody there gains much from a tool that points out a railway. I kept it for myself, and it’s where I learned to build a whole pipeline.</p><p><a href="https://adamfulop.substack.com/p/property-beagle-how-i-built-a-hunter">Read the original build diary on Substack ↗</a></p></div></section>
+</article>
+<nav class="wrap case-next" aria-label="Return"><a href="../projects.html#beagle"><b>← Back to AI projects</b></a></nav>
+</main>
+<footer id="contact"><div class="wrap"><div><b>Get in touch</b><a href="https://www.linkedin.com/in/fulopadam/">Message Adam on LinkedIn ↗</a></div>
+ <div><b>Writing</b><a href="https://adamfulop.substack.com">Substack ↗</a> · <a href="https://medium.com/@adamfulop.com/how-we-designed-an-e-receipt-app-for-cashless-payments-case-study-dc4a10b6db86">Medium ↗</a></div>
+ <div><b>Code</b><a href="https://github.com/aadaam1">GitHub ↗</a></div>
+ <a href="../index.html">Back to Home ↑</a></div></footer>
+<script src="../assets/site.js" defer></script>
+</body></html>

@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en" class="js-off">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chat-to-3D Workbench, open-source 3D design with AI · Adam Fulop</title>
+<meta name="description" content="From four printed garden tap aerators to an open-source tool for describing, inspecting and revising a design in 3D.">
+<link rel="icon" href="../assets/icon.svg" type="image/svg+xml">
+<link rel="canonical" href="https://adamfulop.com/work/workbench.html">
+<meta property="og:title" content="Chat-to-3D Workbench, open-source 3D design with AI · Adam Fulop">
+<meta property="og:description" content="From four printed garden tap aerators to an open-source tool for describing, inspecting and revising a design in 3D.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://adamfulop.com/work/workbench.html">
+<meta property="og:image" content="https://adamfulop.com/assets/img/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","headline":"11 releases in 10 days, starting from a garden tap","description":"From four printed garden tap aerators to an open-source tool for describing, inspecting and revising a design in 3D.","url":"https://adamfulop.com/work/workbench.html","image":"https://adamfulop.com/assets/img/share.jpg","author":{"@type":"Person","@id":"https://adamfulop.com/#adam","name":"Adam Fulop","url":"https://adamfulop.com/"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://adamfulop.com/"},{"@type":"ListItem","position":2,"name":"AI projects","item":"https://adamfulop.com/projects.html"},{"@type":"ListItem","position":3,"name":"11 releases in 10 days, starting from a garden tap","item":"https://adamfulop.com/work/workbench.html"}]},{"@type":"SoftwareSourceCode","name":"Chat-to-3D Workbench","description":"From four printed garden tap aerators to an open-source tool for describing, inspecting and revising a design in 3D.","codeRepository":"https://github.com/aadaam1/chat-to-3d-workbench","license":"https://opensource.org/license/mit","author":{"@type":"Person","@id":"https://adamfulop.com/#adam","name":"Adam Fulop","url":"https://adamfulop.com/"}}]}</script>
+<link rel="preload" href="../assets/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/site.css">
+<link rel="stylesheet" href="../assets/portfolio.css">
+<link rel="stylesheet" href="../assets/review.css"></head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap">
+<a class="mark" href="../index.html"><svg viewBox="0 0 32 34" width="32" height="34" aria-hidden="true"><path fill="currentColor" d="M1 9 16 1l15 8-15 8zM1 13l15 8 15-8v6l-15 8-15-8zM1 23l15 8 15-8v3l-15 8-15-8z"/></svg>Adam Fulop</a>
+<nav aria-label="Main"><a href="../index.html">Home</a><a href="../projects.html" aria-current="page">AI projects</a><a href="../writing.html">Writing</a><a href="../career.html">Career</a><a href="../contact.html">Contact</a></nav></div></header>
+
+<main id="main">
+<div class="wrap cols top2 case2"><div class="crumbs note"><a href="../projects.html">AI projects</a><span>/</span><span>Chat-to-3D Workbench · Open source</span></div>
+<h1>11 releases in 10 days, starting from a garden tap</h1><p class="intro-p">In August I designed a part for my tap with Claude, then left it alone. In November I came back and turned the way I’d worked into an open-source library.</p>
+<dl class="overview"><dt>My role</dt><dd>Product owner and sole maintainer</dd><dt>When</dt><dd>11 releases, 9 to 18 November 2026</dd><dt>Built with</dt><dd>Claude Code wrote the code. 392 tests check every change.</dd><dt>Result</dt><dd>A printed part, a CAD workflow, and 10 projects designed with it</dd><dt>Links</dt><dd><a href="https://github.com/aadaam1/chat-to-3d-workbench">Code on GitHub ↗</a><br><a href="../index.html#model">Try the timber frame on the home page →</a></dd></dl></div>
+<article class="prose parts">
+<section class="part" id="section-1"><h2>One part, four prints</h2><div class="text"><p>The water from my garden tap went in every direction, so I designed a screw-on part to straighten it. I printed one, a colleague made another and two manufacturers in China made the other two. Next I’ll compare all four on the same tap.</p></div><div class="wide compare tap-detail"><figure><div class="frame"><video class="loop" muted playsinline loop preload="metadata" poster="../assets/img/wb-aerator-studio-turn.jpg" aria-label="Studio render of the threaded tap fitting"><source src="../assets/video/wb-aerator-studio-turn.mp4" type="video/mp4"></video><button class="toggle" type="button" aria-label="Pause the animation"><svg class="i-pause" viewBox="0 0 24 24" fill="currentColor"><rect x="6" y="5" width="4" height="14" rx="1"/><rect x="14" y="5" width="4" height="14" rx="1"/></svg><svg class="i-play" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></button></div><figcaption>The outside of the aerator, rendered in a metal finish.</figcaption></figure>
+<figure><img src="../assets/img/tap-section.png" alt="Section through the aerator with the threaded inlet above the outlet"><figcaption>The same idea cut open. Water enters at the top.</figcaption></figure></div></section>
+<section class="part" id="section-3"><h2>How do I ask for one small change?</h2><div class="text"><p>I wanted deeper ribs on the grip. Pointing at them took a second. Explaining to a chatbot which ribs I meant was another matter. When I moved on to a garden shed and asked for the same one twice, I got two different sheds.</p><p>So I built Workbench around that. I pin a comment to the exact part, check the revision and get new files. The rest of the design stays as it was.</p></div><figure class="wide">
+    <div class="dim"><i></i><span>talk it through → look and comment → check it → get the files</span><i></i></div>
+    <img src="../assets/img/wb-preview-studio.jpg" alt="The Studio preview: a steel tap aerator, a comment pinned to its grip ribs reading 'Make the grip ribs a little deeper'" loading="lazy">
+    <figcaption><span>A comment pinned to the grip ribs in the Studio preview.</span><span class="note">Real screenshot</span></figcaption>
+  </figure></section>
+<section class="part"><h2>Then I could reuse the pieces</h2><div class="text"><p>Once the posts, beams and roof of a shed worked together, a pergola and a summer kitchen could share them. The shopping list checks sizes against what suppliers here really sell.</p></div><figure class="wide">
+    <div class="reel" tabindex="0" aria-label="Structures built from the same blocks" style="margin-inline:0;padding-inline:0">
+      <figure><img src="../assets/img/wb-structure-gable-shed.jpg" alt="A gable-roof shed" loading="lazy"><figcaption><span>Shed, gable roof</span></figcaption></figure>
+      <figure><img src="../assets/img/wb-structure-terrace.jpg" alt="A terrace on ground screws" loading="lazy"><figcaption><span>Terrace on ground screws</span></figcaption></figure>
+      <figure><img src="../assets/img/wb-structure-pergola.jpg" alt="An open pergola with knee braces" loading="lazy"><figcaption><span>Pergola, braced both ways</span></figcaption></figure>
+      <figure><img src="../assets/img/wb-structure-summer-kitchen.jpg" alt="A summer kitchen: a roof on posts over a deck with a back wall" loading="lazy"><figcaption><span>Summer kitchen</span></figcaption></figure>
+      <figure><img src="../assets/img/wb-shed-frame.jpg" alt="The bare frame of a garden shed" loading="lazy"><figcaption><span>The frame, as a carpenter frames it</span></figcaption></figure>
+    </div>
+  </figure></section>
+<section class="part" id="section-4"><h2>What it can’t judge</h2><div class="text"><p>By the sixth pergola I could regenerate every piece and every cut, and the ridge still ran the wrong way. My tests only told me that something had changed. Anything load-bearing still needs a professional, and I wish I’d brought a carpenter in earlier.</p></div></section>
+</article>
+<nav class="wrap case-next" aria-label="Return"><a href="../projects.html#workbench"><b>← Back to AI projects</b></a></nav>
+</main>
+
+<footer id="contact"><div class="wrap"><div><b>Get in touch</b><a href="https://www.linkedin.com/in/fulopadam/">Message Adam on LinkedIn ↗</a></div>
+ <div><b>Writing</b><a href="https://adamfulop.substack.com">Substack ↗</a> · <a href="https://medium.com/@adamfulop.com/how-we-designed-an-e-receipt-app-for-cashless-payments-case-study-dc4a10b6db86">Medium ↗</a></div>
+ <div><b>Code</b><a href="https://github.com/aadaam1">GitHub ↗</a></div>
+ <a href="../index.html">Back to Home ↑</a></div></footer>
+<script src="../assets/site.js" defer></script>
+</body>
+</html>
